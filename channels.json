@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T14:19:20.228845+00:00",
+  "generated": "2026-12-10T16:25:43.616266+00:00",
   "default_channel": "PTCSimran.in",
-  "total_channels": 1577,
+  "total_channels": 1573,
   "sections": [
     {
       "id": "punjabi",
@@ -257,8 +257,8 @@
           "logo": "https://i.imgur.com/K81vNbk.png",
           "category": "Religious",
           "languages": [
-            "pan",
-            "eng"
+            "eng",
+            "pan"
           ],
           "is_punjabi": true,
           "streams": [
@@ -359,6 +359,25 @@
           ]
         },
         {
+          "id": "ApnaPunjabTV.in",
+          "name": "Apna Punjab TV",
+          "logo": "https://www.apnapunjab.tv/images/logo.png",
+          "category": "General",
+          "languages": [
+            "pan"
+          ],
+          "is_punjabi": true,
+          "streams": [
+            {
+              "url": "https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "Apna Punjab TV"
+          ]
+        },
+        {
           "id": "ChardiklaGurbaaniTV.in",
           "name": "Chardikla Gurbaani TV",
           "logo": "https://i.imgur.com/NXD8CPq.png",
@@ -429,6 +448,25 @@
           ],
           "aliases": [
             "Chardikla Time TV North America"
+          ]
+        },
+        {
+          "id": "ChintpurniLive.in",
+          "name": "Chintpurni Live",
+          "logo": "https://papaji.freetvindia.com/media/Chintpurni_Live.png",
+          "category": "Religious",
+          "languages": [
+            "pan"
+          ],
+          "is_punjabi": true,
+          "streams": [
+            {
+              "url": "https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "Chintpurni Live"
           ]
         },
         {
@@ -529,8 +567,8 @@
           "logo": "https://i.imgur.com/xNCDWHR.png",
           "category": "General",
           "languages": [
-            "hin",
             "pan",
+            "hin",
             "eng"
           ],
           "is_punjabi": true,
@@ -561,6 +599,25 @@
           ],
           "aliases": [
             "Dukh Nivaran"
+          ]
+        },
+        {
+          "id": "DukhnivaranPatialaLive.in",
+          "name": "Dukhnivaran Patiala Live",
+          "logo": "https://papaji.freetvindia.com/media/dukhniwaran.png",
+          "category": "Religious",
+          "languages": [
+            "pan"
+          ],
+          "is_punjabi": true,
+          "streams": [
+            {
+              "url": "https://samitaorigin.tangotv.in/DUKHNIWARAN/SAMITAORIGIN/index.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "Dukhnivaran Patiala Live"
           ]
         },
         {
@@ -595,6 +652,10 @@
           "streams": [
             {
               "url": "https://cdn.pishow.tv/ott/live/10008/master.m3u8",
+              "status": "working"
+            },
+            {
+              "url": "https://samitaorigin.tangotv.in/FAST1/SAMITAORIGIN/index.m3u8",
               "status": "working"
             }
           ],
@@ -673,13 +734,13 @@
           "logo": "https://i.imgur.com/EO6cYUI.png",
           "category": "Religious",
           "languages": [
-            "tgl",
-            "hin",
-            "ara",
-            "zho",
-            "eng",
             "urd",
-            "pan"
+            "zho",
+            "pan",
+            "ara",
+            "hin",
+            "eng",
+            "tgl"
           ],
           "is_punjabi": true,
           "streams": [
@@ -795,16 +856,16 @@
           "is_punjabi": true,
           "streams": [
             {
-              "url": "https://livingindia.ottlive.co.in/livingindia/index.m3u8",
-              "status": "working"
-            },
-            {
               "url": "https://livingindiaottlive.akamaized.net/livingindia/index.m3u8",
               "status": "working"
             },
             {
               "url": "https://stream.ottlive.co.in/livingindia/index.m3u8",
               "status": "working"
+            },
+            {
+              "url": "https://livingindia.ottlive.co.in/livingindia/index.m3u8",
+              "status": "unverified"
             }
           ],
           "aliases": [
@@ -965,6 +1026,25 @@
           ]
         },
         {
+          "id": "NanaksarLive.in",
+          "name": "Nanaksar Live",
+          "logo": "https://papaji.freetvindia.com/media/Nanasar_live.png",
+          "category": "Religious",
+          "languages": [
+            "pan"
+          ],
+          "is_punjabi": true,
+          "streams": [
+            {
+              "url": "https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "Nanaksar Live"
+          ]
+        },
+        {
           "id": "NewsOnly.in",
           "name": "News Only",
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/News_Only.png",
@@ -1036,11 +1116,11 @@
           "logo": "https://i.imgur.com/V2jREQ5.png",
           "category": "General",
           "languages": [
+            "msa",
             "zho",
-            "tam",
-            "eng",
             "pan",
-            "msa"
+            "tam",
+            "eng"
           ],
           "is_punjabi": true,
           "streams": [
@@ -1179,12 +1259,12 @@
               "status": "working"
             },
             {
-              "url": "https://livingindia.ottlive.co.in/punjabihits/index.m3u8",
+              "url": "https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8",
               "status": "working"
             },
             {
-              "url": "https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8",
-              "status": "working"
+              "url": "https://livingindia.ottlive.co.in/punjabihits/index.m3u8",
+              "status": "unverified"
             }
           ],
           "aliases": [
@@ -1261,6 +1341,25 @@
           ]
         },
         {
+          "id": "Ragni.in",
+          "name": "Ragni",
+          "logo": "https://papaji.freetvindia.com/media/Ragni.png",
+          "category": "Religious",
+          "languages": [
+            "pan"
+          ],
+          "is_punjabi": true,
+          "streams": [
+            {
+              "url": "https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "Ragni"
+          ]
+        },
+        {
           "id": "RozanaSpokesman.in",
           "name": "Rozana Spokesman",
           "logo": "https://www.rozanaspokesman.in/images/logospokesman.png",
@@ -1304,6 +1403,25 @@
           ],
           "aliases": [
             "SADA TV"
+          ]
+        },
+        {
+          "id": "Saang.in",
+          "name": "Saang",
+          "logo": "https://papaji.freetvindia.com/media/Saang_TV.png",
+          "category": "Religious",
+          "languages": [
+            "pan"
+          ],
+          "is_punjabi": true,
+          "streams": [
+            {
+              "url": "https://samitaorigin.tangotv.in/SAANGTV/SAMITAORIGIN/index.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "Saang"
           ]
         },
         {
@@ -1502,33 +1620,14 @@
           ]
         },
         {
-          "id": "ApnaPunjabTV.in",
-          "name": "Apna Punjab TV",
-          "logo": "https://www.apnapunjab.tv/images/logo.png",
-          "category": "General",
-          "languages": [
-            "pan"
-          ],
-          "is_punjabi": true,
-          "streams": [
-            {
-              "url": "https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "Apna Punjab TV"
-          ]
-        },
-        {
           "id": "BTLTV.nl",
           "name": "BTL TV",
           "logo": "https://yt3.googleusercontent.com/ytc/APkrFKZYgQTsDhkbaqmPRCPZIf0UgZqF1wa6aG2eo8ti=s176-c-k-c0x00ffffff-no-rj-mo",
           "category": "Religious",
           "languages": [
+            "eng",
             "urd",
-            "pan",
-            "eng"
+            "pan"
           ],
           "is_punjabi": true,
           "streams": [
@@ -1539,44 +1638,6 @@
           ],
           "aliases": [
             "BTL TV"
-          ]
-        },
-        {
-          "id": "ChintpurniLive.in",
-          "name": "Chintpurni Live",
-          "logo": "https://papaji.freetvindia.com/media/Chintpurni_Live.png",
-          "category": "Religious",
-          "languages": [
-            "pan"
-          ],
-          "is_punjabi": true,
-          "streams": [
-            {
-              "url": "https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "Chintpurni Live"
-          ]
-        },
-        {
-          "id": "DukhnivaranPatialaLive.in",
-          "name": "Dukhnivaran Patiala Live",
-          "logo": "https://papaji.freetvindia.com/media/dukhniwaran.png",
-          "category": "Religious",
-          "languages": [
-            "pan"
-          ],
-          "is_punjabi": true,
-          "streams": [
-            {
-              "url": "https://samitaorigin.tangotv.in/DUKHNIWARAN/SAMITAORIGIN/index.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "Dukhnivaran Patiala Live"
           ]
         },
         {
@@ -1599,25 +1660,6 @@
           ]
         },
         {
-          "id": "NanaksarLive.in",
-          "name": "Nanaksar Live",
-          "logo": "https://papaji.freetvindia.com/media/Nanasar_live.png",
-          "category": "Religious",
-          "languages": [
-            "pan"
-          ],
-          "is_punjabi": true,
-          "streams": [
-            {
-              "url": "https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "Nanaksar Live"
-          ]
-        },
-        {
           "id": "PrimeCanadaTV.ca",
           "name": "Prime Canada TV",
           "logo": "https://i.imgur.com/Vji81jB.png",
@@ -1634,44 +1676,6 @@
           ],
           "aliases": [
             "Prime Canada TV"
-          ]
-        },
-        {
-          "id": "Ragni.in",
-          "name": "Ragni",
-          "logo": "https://papaji.freetvindia.com/media/Ragni.png",
-          "category": "Religious",
-          "languages": [
-            "pan"
-          ],
-          "is_punjabi": true,
-          "streams": [
-            {
-              "url": "https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "Ragni"
-          ]
-        },
-        {
-          "id": "Saang.in",
-          "name": "Saang",
-          "logo": "https://papaji.freetvindia.com/media/Saang_TV.png",
-          "category": "Religious",
-          "languages": [
-            "pan"
-          ],
-          "is_punjabi": true,
-          "streams": [
-            {
-              "url": "https://samitaorigin.tangotv.in/SAANGTV/SAMITAORIGIN/index.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "Saang"
           ]
         }
       ]
@@ -1790,14 +1794,14 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS/images/LOGO_HD/image.png",
           "category": "Sports",
           "languages": [
+            "sgn",
+            "tam",
             "kan",
             "ben",
-            "sgn",
-            "hin",
             "bho",
-            "tam",
-            "eng",
-            "tel"
+            "tel",
+            "hin",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -1843,10 +1847,10 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_2/images/LOGO_HD/image.png",
           "category": "Sports",
           "languages": [
-            "tel",
             "tam",
             "hin",
-            "eng"
+            "eng",
+            "tel"
           ],
           "is_punjabi": false,
           "streams": [
@@ -1874,8 +1878,8 @@
           "category": "Sports",
           "languages": [
             "ben",
-            "hin",
             "mal",
+            "hin",
             "eng"
           ],
           "is_punjabi": false,
@@ -1914,8 +1918,8 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_4_HD/images/LOGO_HD/LOGO_HD_image.png",
           "category": "Sports",
           "languages": [
-            "tel",
             "kan",
+            "tel",
             "tam"
           ],
           "is_punjabi": false,
@@ -1935,8 +1939,8 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5_HD/images/LOGO_HD/image.png",
           "category": "Sports",
           "languages": [
-            "ben",
             "mal",
+            "ben",
             "eng"
           ],
           "is_punjabi": false,
@@ -2149,8 +2153,8 @@
           "logo": "https://static.wikia.nocookie.net/logopedia/images/8/87/Antena_Play_symbol_white_2022.svg/revision/latest/scale-to-width-down/1000?cb=20251128201145",
           "category": "Sports",
           "languages": [
-            "ron",
-            "eng"
+            "eng",
+            "ron"
           ],
           "is_punjabi": false,
           "streams": [
@@ -2730,26 +2734,26 @@
           "logo": "https://i.imgur.com/olQJgm7.png",
           "category": "Sports",
           "languages": [
-            "ces",
-            "ita",
-            "por",
-            "slv",
-            "tur",
-            "ukr",
-            "fin",
-            "nld",
-            "ell",
-            "deu",
-            "rus",
-            "eng",
-            "spa",
             "rom",
+            "eng",
+            "ces",
+            "bul",
+            "pol",
+            "tur",
+            "ita",
             "fra",
             "srp",
-            "pol",
-            "hun",
+            "deu",
+            "nld",
+            "fin",
+            "spa",
+            "slv",
             "dan",
-            "bul"
+            "hun",
+            "ell",
+            "ukr",
+            "rus",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -2776,26 +2780,26 @@
           "logo": "https://i.imgur.com/f56dHgR.png",
           "category": "Sports",
           "languages": [
+            "rom",
+            "eng",
             "ces",
-            "ita",
-            "por",
-            "slv",
+            "bul",
+            "pol",
             "tur",
-            "ukr",
-            "fin",
-            "nld",
-            "ell",
+            "ita",
+            "fra",
             "srb",
             "deu",
-            "rus",
-            "eng",
+            "nld",
+            "fin",
             "spa",
-            "rom",
-            "fra",
-            "pol",
-            "hun",
+            "slv",
             "dan",
-            "bul"
+            "hun",
+            "ell",
+            "ukr",
+            "rus",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -2864,8 +2868,8 @@
           "logo": "https://i.imgur.com/qBVqtYd.png",
           "category": "Sports",
           "languages": [
-            "eng",
-            "tur"
+            "tur",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -2904,12 +2908,12 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png",
           "category": "Sports",
           "languages": [
+            "fra",
             "spa",
-            "deu",
             "ita",
-            "por",
+            "deu",
             "eng",
-            "fra"
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -3032,8 +3036,8 @@
           "logo": "https://i.imgur.com/a9ZtP17.png",
           "category": "Sports",
           "languages": [
-            "ron",
-            "eng"
+            "eng",
+            "ron"
           ],
           "is_punjabi": false,
           "streams": [
@@ -3204,8 +3208,8 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Fubo_Sports_Network_2023_Logo.webp/960px-Fubo_Sports_Network_2023_Logo.webp.png",
           "category": "Sports",
           "languages": [
-            "zho",
             "spa",
+            "zho",
             "eng"
           ],
           "is_punjabi": false,
@@ -3394,6 +3398,25 @@
           ]
         },
         {
+          "id": "Kabaddi24x7.in",
+          "name": "Kabaddi 24x7",
+          "logo": "https://papaji.freetvindia.com/media/kabaddi_24x7.png",
+          "category": "Sports",
+          "languages": [
+            "hin"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "Kabaddi 24x7"
+          ]
+        },
+        {
           "id": "LacrosseTV.us",
           "name": "Lacrosse TV",
           "logo": "https://yt3.googleusercontent.com/ytc/AIdro_m_xSJFydxZ9QBU-85OuchjmzS0Bo0_Tukmk7to8hBfyl8=s512-c-k-c0x00ffffff-no-rj",
@@ -3441,15 +3464,11 @@
           "logo": "https://i.imgur.com/QhdxNsB.png",
           "category": "Sports",
           "languages": [
-            "eng",
-            "rus"
+            "rus",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
-            {
-              "url": "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8",
-              "status": "working"
-            },
             {
               "url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8",
               "status": "working"
@@ -3673,8 +3692,8 @@
           "logo": "https://i.imgur.com/2ByDyzL.png",
           "category": "Sports",
           "languages": [
-            "fra",
             "ita",
+            "fra",
             "eng"
           ],
           "is_punjabi": false,
@@ -3980,11 +3999,11 @@
           "logo": "https://images.pluto.tv/channels/68ac55bb3efb41cd979a65ec/colorLogoPNG_1760517441951.png",
           "category": "Sports",
           "languages": [
-            "swe",
-            "eng",
-            "dan",
+            "nor",
             "fin",
-            "nor"
+            "dan",
+            "swe",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -4030,9 +4049,9 @@
           "logo": "https://images.pluto.tv/channels/6357f3de3643ba0007bc0b50/colorLogoPNG_1746816938506.png",
           "category": "Sports",
           "languages": [
-            "dan",
             "nor",
             "swe",
+            "dan",
             "eng"
           ],
           "is_punjabi": false,
@@ -4241,10 +4260,10 @@
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Red_Bull_TV.png",
           "category": "Sports",
           "languages": [
-            "spa",
             "deu",
-            "por",
-            "eng"
+            "spa",
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -4690,25 +4709,6 @@
           ]
         },
         {
-          "id": "TVSWomenSports.us",
-          "name": "TVS Women Sports",
-          "logo": "https://i.imgur.com/8hC4PfF.png",
-          "category": "Sports",
-          "languages": [
-            "eng"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8",
-              "status": "working"
-            }
-          ],
-          "aliases": [
-            "TVS Women Sports"
-          ]
-        },
-        {
           "id": "TalentTV.lk",
           "name": "Talent TV",
           "logo": "https://talenttv.lk/logo-footer.png",
@@ -4912,11 +4912,11 @@
           "logo": "https://i.imgur.com/98kLMjj.png",
           "category": "Sports",
           "languages": [
+            "fra",
             "spa",
-            "deu",
             "ita",
-            "eng",
-            "fra"
+            "deu",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -5093,10 +5093,10 @@
           "logo": "https://i.imgur.com/2Z2EmZF.png",
           "category": "Sports",
           "languages": [
-            "eng",
             "fra",
-            "por",
-            "nld"
+            "nld",
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -5115,10 +5115,10 @@
           "logo": "https://i.imgur.com/OGj3qf5.png",
           "category": "Sports",
           "languages": [
-            "eng",
             "fra",
-            "por",
-            "nld"
+            "nld",
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -5285,25 +5285,6 @@
           ],
           "aliases": [
             "Golf Channel"
-          ]
-        },
-        {
-          "id": "Kabaddi24x7.in",
-          "name": "Kabaddi 24x7",
-          "logo": "https://papaji.freetvindia.com/media/kabaddi_24x7.png",
-          "category": "Sports",
-          "languages": [
-            "hin"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "Kabaddi 24x7"
           ]
         },
         {
@@ -5584,9 +5565,9 @@
           "logo": "https://i.imgur.com/ORCu0w0.png",
           "category": "Sports",
           "languages": [
-            "eng",
             "kir",
-            "rus"
+            "rus",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -5616,6 +5597,25 @@
           ],
           "aliases": [
             "TSN4"
+          ]
+        },
+        {
+          "id": "TVSWomenSports.us",
+          "name": "TVS Women Sports",
+          "logo": "https://i.imgur.com/8hC4PfF.png",
+          "category": "Sports",
+          "languages": [
+            "eng"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8",
+              "status": "unverified"
+            }
+          ],
+          "aliases": [
+            "TVS Women Sports"
           ]
         },
         {
@@ -5658,30 +5658,6 @@
           ]
         },
         {
-          "id": "VoyoEvents.ro",
-          "name": "Voyo Events",
-          "logo": "https://static.wikia.nocookie.net/logopedia/images/d/df/Voyo_2026.svg/revision/latest/scale-to-width-down/1000?cb=20261006171646",
-          "category": "Sports",
-          "languages": [
-            "ron",
-            "eng"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "http://89.45.22.101:8011/play/a001/index.m3u8",
-              "status": "unverified"
-            },
-            {
-              "url": "http://89.45.22.101:8011/play/a002/index.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "Voyo Events"
-          ]
-        },
-        {
           "id": "Willow.us",
           "name": "Willow",
           "logo": "https://i.imgur.com/v7nSm7M.png",
@@ -5710,11 +5686,11 @@
           "logo": "https://i.imgur.com/Vtk2cGI.png",
           "category": "Sports",
           "languages": [
+            "msa",
+            "fra",
             "ara",
             "tur",
-            "eng",
-            "msa",
-            "fra"
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -6148,8 +6124,8 @@
           "logo": null,
           "category": "News",
           "languages": [
-            "vie",
-            "eng"
+            "eng",
+            "vie"
           ],
           "is_punjabi": false,
           "streams": [
@@ -7034,8 +7010,8 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_URDU/images/LOGO_HD/image.png",
           "category": "General",
           "languages": [
-            "urd",
             "hin",
+            "urd",
             "eng"
           ],
           "is_punjabi": false,
@@ -7334,8 +7310,8 @@
           "logo": "https://i.imgur.com/RRc23ra.png",
           "category": "Culture",
           "languages": [
-            "eng",
-            "kor"
+            "kor",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -7556,8 +7532,8 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/NTD_Logo_with_symbol.svg/960px-NTD_Logo_with_symbol.svg.png",
           "category": "News",
           "languages": [
-            "man",
             "zho",
+            "man",
             "eng"
           ],
           "is_punjabi": false,
@@ -7585,8 +7561,8 @@
           "logo": "https://i.imgur.com/MfyRQCs.png",
           "category": "News",
           "languages": [
-            "ara",
             "spa",
+            "ara",
             "eng"
           ],
           "is_punjabi": false,
@@ -7609,8 +7585,8 @@
           ]
         },
         {
-          "id": "News12Conneticut.us",
-          "name": "News12 Conneticut",
+          "id": "News12HudsonValley.us",
+          "name": "News12 Hudson Valley",
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
           "category": "News",
           "languages": [
@@ -7619,12 +7595,12 @@
           "is_punjabi": false,
           "streams": [
             {
-              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https",
+              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https",
               "status": "working"
             }
           ],
           "aliases": [
-            "News12 Conneticut"
+            "News12 Hudson Valley"
           ]
         },
         {
@@ -7670,25 +7646,6 @@
           ]
         },
         {
-          "id": "News12Westchester.us",
-          "name": "News12 Westchester",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
-          "category": "News",
-          "languages": [
-            "eng"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https",
-              "status": "working"
-            }
-          ],
-          "aliases": [
-            "News12 Westchester"
-          ]
-        },
-        {
           "id": "News12PlusLongIsland.us",
           "name": "News12+ Long Island",
           "logo": "https://i.ibb.co/p6FPNcCk/news12plus-LI.jpg",
@@ -7712,9 +7669,9 @@
           ]
         },
         {
-          "id": "News12PlusNewJersey.us",
-          "name": "News12+ New Jersey",
-          "logo": "https://i.ibb.co/qYCVcWDV/news12plus-NJ.jpg",
+          "id": "News12PlusNewYork.us",
+          "name": "News12+ New York",
+          "logo": "https://i.ibb.co/tThKYM09/news12plus-NYC.jpg",
           "category": "News",
           "languages": [
             "eng"
@@ -7722,12 +7679,12 @@
           "is_punjabi": false,
           "streams": [
             {
-              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8",
+              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8",
               "status": "working"
             }
           ],
           "aliases": [
-            "News12+ New Jersey"
+            "News12+ New York"
           ]
         },
         {
@@ -8517,11 +8474,11 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TRAVELXP/images/LOGO_HD/image.png",
           "category": "Travel",
           "languages": [
+            "ces",
+            "tam",
             "ben",
             "hin",
             "rus",
-            "ces",
-            "tam",
             "eng"
           ],
           "is_punjabi": false,
@@ -8921,8 +8878,8 @@
           ]
         },
         {
-          "id": "News12HudsonValley.us",
-          "name": "News12 Hudson Valley",
+          "id": "News12Conneticut.us",
+          "name": "News12 Conneticut",
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
           "category": "News",
           "languages": [
@@ -8931,12 +8888,12 @@
           "is_punjabi": false,
           "streams": [
             {
-              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https",
+              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https",
               "status": "unverified"
             }
           ],
           "aliases": [
-            "News12 Hudson Valley"
+            "News12 Conneticut"
           ]
         },
         {
@@ -8956,6 +8913,25 @@
           ],
           "aliases": [
             "News12 New Jersey"
+          ]
+        },
+        {
+          "id": "News12Westchester.us",
+          "name": "News12 Westchester",
+          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/News_12_logo_2019.png/960px-News_12_logo_2019.png",
+          "category": "News",
+          "languages": [
+            "eng"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12WH_A1/index_new.m3u8?omap=https",
+              "status": "unverified"
+            }
+          ],
+          "aliases": [
+            "News12 Westchester"
           ]
         },
         {
@@ -8997,9 +8973,9 @@
           ]
         },
         {
-          "id": "News12PlusNewYork.us",
-          "name": "News12+ New York",
-          "logo": "https://i.ibb.co/tThKYM09/news12plus-NYC.jpg",
+          "id": "News12PlusNewJersey.us",
+          "name": "News12+ New Jersey",
+          "logo": "https://i.ibb.co/qYCVcWDV/news12plus-NJ.jpg",
           "category": "News",
           "languages": [
             "eng"
@@ -9007,12 +8983,12 @@
           "is_punjabi": false,
           "streams": [
             {
-              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8",
+              "url": "https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NJ_A1/index_new.m3u8",
               "status": "unverified"
             }
           ],
           "aliases": [
-            "News12+ New York"
+            "News12+ New Jersey"
           ]
         },
         {
@@ -9347,6 +9323,25 @@
           "aliases": [
             "ABP News",
             "एबीपी न्यूज़"
+          ]
+        },
+        {
+          "id": "AJNetNews.in",
+          "name": "AJ Net News",
+          "logo": "https://i.imgur.com/DT9VB1Q.png",
+          "category": "News",
+          "languages": [
+            "mal"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "AJ Net News"
           ]
         },
         {
@@ -10527,8 +10522,8 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INH_24X7/images/LOGO_HD/image.png",
           "category": "News",
           "languages": [
-            "hne",
-            "hin"
+            "hin",
+            "hne"
           ],
           "is_punjabi": false,
           "streams": [
@@ -12566,8 +12561,8 @@
           "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/News18JKLH.png",
           "category": "News",
           "languages": [
-            "urd",
-            "hin"
+            "hin",
+            "urd"
           ],
           "is_punjabi": false,
           "streams": [
@@ -13456,6 +13451,25 @@
           ],
           "aliases": [
             "Republic Kannada"
+          ]
+        },
+        {
+          "id": "STVHaryanaNews.in",
+          "name": "STV Haryana News",
+          "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/STV-HARYANA--logo-Transperent.png",
+          "category": "News",
+          "languages": [
+            "hin"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "STV Haryana News"
           ]
         },
         {
@@ -14697,25 +14711,6 @@
           ]
         },
         {
-          "id": "AJNetNews.in",
-          "name": "AJ Net News",
-          "logo": "https://i.imgur.com/DT9VB1Q.png",
-          "category": "News",
-          "languages": [
-            "mal"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "AJ Net News"
-          ]
-        },
-        {
           "id": "ME24Tamil.in",
           "name": "ME24 Tamil",
           "logo": "https://yt3.googleusercontent.com/S0VbxZv3csKk0_O9fcExcgWKssT1nUlHXT1uiyIuIlCYCu4_1EtJ4kJlgx4Gtwwa5Rbe0f2l=s900-c-k-c0x00ffffff-no-rj",
@@ -14770,25 +14765,6 @@
           ],
           "aliases": [
             "RDX Goa"
-          ]
-        },
-        {
-          "id": "STVHaryanaNews.in",
-          "name": "STV Haryana News",
-          "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/STV-HARYANA--logo-Transperent.png",
-          "category": "News",
-          "languages": [
-            "hin"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "http://103.175.73.12:8080/live/607/607_0.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "STV Haryana News"
           ]
         },
         {
@@ -15187,11 +15163,11 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/AXN_White_logo_%282015%29.svg/1280px-AXN_White_logo_%282015%29.svg.png",
           "category": "Entertainment",
           "languages": [
-            "czh",
             "pol",
-            "por",
+            "bul",
+            "czh",
             "eng",
-            "bul"
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -15435,6 +15411,10 @@
             },
             {
               "url": "https://samitaorigin.tangotv.in/ALLTIMEMOVIES/SAMITAORIGIN/index.m3u8",
+              "status": "working"
+            },
+            {
+              "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
               "status": "working"
             }
           ],
@@ -15772,16 +15752,43 @@
               "status": "working"
             },
             {
-              "url": "https://amg01408-amg01408c6-amgplt0747.playout.now3.amagi.tv/b4ua001/playlist.m3u8",
-              "status": "unverified"
+              "url": "https://fta.ektv.in/live/44/44_0.m3u8",
+              "status": "working"
             },
             {
-              "url": "http://163.61.226.31:9981/stream/channelid/282021969?profile=pass",
-              "status": "unverified"
+              "url": "https://mumt06.tangotv.in/qYyB8fXVB4UKADAK/index.m3u8",
+              "status": "working"
             }
           ],
           "aliases": [
             "B4U Kadak"
+          ]
+        },
+        {
+          "id": "B4UMovies.in",
+          "name": "B4U Movies",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/b4u_movies.png",
+          "category": "Movies",
+          "languages": [
+            "hin"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://cdn.pishow.tv/ott/live/419/master.m3u8",
+              "status": "working"
+            },
+            {
+              "url": "https://fta.ektv.in/live/43/43_0.m3u8",
+              "status": "working"
+            },
+            {
+              "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
+              "status": "unverified"
+            }
+          ],
+          "aliases": [
+            "B4U Movies"
           ]
         },
         {
@@ -15847,8 +15854,8 @@
           "logo": "https://images.pluto.tv/channels/5ff768b6a4c8b80008498610/colorLogoPNG_1756804608228.png",
           "category": "Entertainment",
           "languages": [
-            "por",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -16450,8 +16457,8 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png",
           "category": "Movies",
           "languages": [
-            "eng",
             "spa",
+            "eng",
             "por"
           ],
           "is_punjabi": false,
@@ -16576,25 +16583,6 @@
           ],
           "aliases": [
             "Circle"
-          ]
-        },
-        {
-          "id": "CitiChannelOnline.in",
-          "name": "Citi Channel Online",
-          "logo": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
-          "category": "Entertainment",
-          "languages": [
-            "und"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
-              "status": "working"
-            }
-          ],
-          "aliases": [
-            "Citi Channel Online"
           ]
         },
         {
@@ -17385,10 +17373,6 @@
             },
             {
               "url": "https://fta.ektv.in/live/467/master.m3u8",
-              "status": "working"
-            },
-            {
-              "url": "https://mumt01.tangotv.in/O5aw8Zn3EPICBHOJPURI/index.m3u8",
               "status": "working"
             }
           ],
@@ -18546,10 +18530,6 @@
             {
               "url": "https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8",
               "status": "working"
-            },
-            {
-              "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8",
-              "status": "working"
             }
           ],
           "aliases": [
@@ -18810,8 +18790,8 @@
           "category": "Entertainment",
           "languages": [
             "spa",
-            "por",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -18858,8 +18838,8 @@
           "category": "Entertainment",
           "languages": [
             "spa",
-            "por",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -18887,8 +18867,8 @@
           "category": "Entertainment",
           "languages": [
             "spa",
-            "por",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -18916,8 +18896,8 @@
           "category": "Entertainment",
           "languages": [
             "spa",
-            "por",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -19200,10 +19180,6 @@
             {
               "url": "https://fta.ektv.in/live/345/master.m3u8",
               "status": "working"
-            },
-            {
-              "url": "https://mumt06.tangotv.in/qYyB8fXVMANORANJANPRIME/index.m3u8",
-              "status": "working"
             }
           ],
           "aliases": [
@@ -19408,11 +19384,11 @@
           "logo": "https://i.imgur.com/PHBgi3h.png",
           "category": "Movies",
           "languages": [
+            "fra",
             "spa",
             "deu",
-            "por",
             "eng",
-            "fra"
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -19439,8 +19415,8 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/MovieSphere_Gold_2025_logo.svg/500px-MovieSphere_Gold_2025_logo.svg.png",
           "category": "Movies",
           "languages": [
-            "zho",
             "spa",
+            "zho",
             "eng"
           ],
           "is_punjabi": false,
@@ -19916,8 +19892,8 @@
           "logo": "https://i.imgur.com/CeMf68L.png",
           "category": "Entertainment",
           "languages": [
-            "fas",
-            "eng"
+            "eng",
+            "fas"
           ],
           "is_punjabi": false,
           "streams": [
@@ -21700,8 +21676,8 @@
           "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/logos/channel/logos/iuxvzu.png",
           "category": "Entertainment",
           "languages": [
-            "eng",
-            "tam"
+            "tam",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -21823,6 +21799,29 @@
           ],
           "aliases": [
             "Suriya TV"
+          ]
+        },
+        {
+          "id": "SuriyanTV.in",
+          "name": "Suriyan TV",
+          "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
+          "category": "Movies",
+          "languages": [
+            "tam"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
+              "status": "working"
+            },
+            {
+              "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
+              "status": "unverified"
+            }
+          ],
+          "aliases": [
+            "Suriyan TV"
           ]
         },
         {
@@ -22913,52 +22912,6 @@
           ]
         },
         {
-          "id": "AE.us",
-          "name": "A&E",
-          "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
-          "category": "Entertainment",
-          "languages": [
-            "eng"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "A&E"
-          ]
-        },
-        {
-          "id": "B4UMovies.in",
-          "name": "B4U Movies",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/b4u_movies.png",
-          "category": "Movies",
-          "languages": [
-            "hin"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://amg01408-amg01408c7-amgplt0747.playout.now3.amagi.tv/b4umo001/playlist.m3u8",
-              "status": "unverified"
-            },
-            {
-              "url": "http://66.102.126.10:8000/play/a01n/index.m3u8",
-              "status": "unverified"
-            },
-            {
-              "url": "http://163.61.226.31:9981/stream/channelid/1547127176?profile=pass",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "B4U Movies"
-          ]
-        },
-        {
           "id": "CCNET.in",
           "name": "CC NET",
           "logo": "https://play-lh.googleusercontent.com/q5iULjQ59LU1X_ExM6aKYQk64fouGbzBtdKTgNSgO8sHdGfTcgcbIaunns9pATnwu2ttBpAm-DftDzV6u-ClJg8",
@@ -22994,6 +22947,25 @@
           ],
           "aliases": [
             "CTB Perth Movies Channel"
+          ]
+        },
+        {
+          "id": "CitiChannelOnline.in",
+          "name": "Citi Channel Online",
+          "logo": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
+          "category": "Entertainment",
+          "languages": [
+            "und"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8",
+              "status": "unverified"
+            }
+          ],
+          "aliases": [
+            "Citi Channel Online"
           ]
         },
         {
@@ -23243,29 +23215,6 @@
           ],
           "aliases": [
             "Sun Surya"
-          ]
-        },
-        {
-          "id": "SuriyanTV.in",
-          "name": "Suriyan TV",
-          "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
-          "category": "Movies",
-          "languages": [
-            "tam"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8",
-              "status": "unverified"
-            },
-            {
-              "url": "https://stream.sscloud7.com/live/suriyantv/index.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "Suriyan TV"
           ]
         },
         {
@@ -23716,15 +23665,15 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANGEL_TV/images/LOGO_HD/image.png",
           "category": "Religious",
           "languages": [
-            "spa",
-            "rus",
-            "ind",
+            "nep",
+            "heb",
             "zho",
             "tam",
+            "spa",
+            "ind",
+            "rus",
             "eng",
-            "por",
-            "heb",
-            "nep"
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -23937,10 +23886,6 @@
           "streams": [
             {
               "url": "https://fta.ektv.in/live/705/master.m3u8",
-              "status": "working"
-            },
-            {
-              "url": "https://mumbai-edge.smartplaytv.in/CVROM/index.m3u8",
               "status": "working"
             },
             {
@@ -24784,25 +24729,6 @@
           ]
         },
         {
-          "id": "NijamTV.in",
-          "name": "Nijam TV",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
-          "category": "Religious",
-          "languages": [
-            "tam"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8",
-              "status": "working"
-            }
-          ],
-          "aliases": [
-            "Nijam TV"
-          ]
-        },
-        {
           "id": "NireekshanaTV.in",
           "name": "Nireekshana TV",
           "logo": "https://i.imgur.com/nGJv6QR.png",
@@ -24888,6 +24814,25 @@
           ],
           "aliases": [
             "PMC Telugu"
+          ]
+        },
+        {
+          "id": "PadharoSA.in",
+          "name": "Padharo SA",
+          "logo": "https://papaji.freetvindia.com/media/padharosa.png",
+          "category": "Religious",
+          "languages": [
+            "hin"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "Padharo SA"
           ]
         },
         {
@@ -25709,22 +25654,22 @@
           ]
         },
         {
-          "id": "PadharoSA.in",
-          "name": "Padharo SA",
-          "logo": "https://papaji.freetvindia.com/media/padharosa.png",
+          "id": "NijamTV.in",
+          "name": "Nijam TV",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png",
           "category": "Religious",
           "languages": [
-            "hin"
+            "tam"
           ],
           "is_punjabi": false,
           "streams": [
             {
-              "url": "https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8",
+              "url": "https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8",
               "status": "unverified"
             }
           ],
           "aliases": [
-            "Padharo SA"
+            "Nijam TV"
           ]
         },
         {
@@ -26111,10 +26056,6 @@
             {
               "url": "https://fta.ektv.in/live/469/master.m3u8",
               "status": "working"
-            },
-            {
-              "url": "https://mumt04.tangotv.in/m18aqlK4EPICMUSIC/index.m3u8",
-              "status": "working"
             }
           ],
           "aliases": [
@@ -26160,6 +26101,10 @@
           "streams": [
             {
               "url": "http://146.59.253.52:8080/hindihitshd/index.m3u8",
+              "status": "working"
+            },
+            {
+              "url": "https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8",
               "status": "working"
             }
           ],
@@ -26717,8 +26662,8 @@
           "logo": "https://i.imgur.com/xx5RQdi.png",
           "category": "Music",
           "languages": [
-            "hin",
-            "nep"
+            "nep",
+            "hin"
           ],
           "is_punjabi": false,
           "streams": [
@@ -26793,7 +26738,7 @@
             },
             {
               "url": "https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8",
-              "status": "unverified"
+              "status": "working"
             }
           ],
           "aliases": [
@@ -27136,14 +27081,14 @@
           "logo": "https://i.ibb.co/MDH1NJZX/IMG-2449.jpg",
           "category": "Animation",
           "languages": [
-            "ind",
-            "zho",
-            "eng",
-            "fil",
-            "tha",
-            "jpn",
             "msa",
-            "yue"
+            "zho",
+            "tha",
+            "fil",
+            "yue",
+            "ind",
+            "jpn",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -27203,27 +27148,6 @@
           ]
         },
         {
-          "id": "Aqlvoy.uz",
-          "name": "Aqlvoy",
-          "logo": "https://i.imgur.com/ekF5cAi.png",
-          "category": "Kids",
-          "languages": [
-            "uzb",
-            "eng",
-            "rus"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8",
-              "status": "working"
-            }
-          ],
-          "aliases": [
-            "Aqlvoy"
-          ]
-        },
-        {
           "id": "Atlas.us",
           "name": "Atlas",
           "logo": "https://whiplash.cc/assets/img/channels/atlas.png",
@@ -27267,11 +27191,11 @@
           "logo": "https://images.pluto.tv/channels/61c09b48d6d97900076e91c5/colorLogoPNG.png",
           "category": "Kids",
           "languages": [
-            "swe",
-            "eng",
-            "dan",
+            "nor",
             "fin",
-            "nor"
+            "dan",
+            "swe",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -27374,21 +27298,21 @@
           "logo": "https://i.imgur.com/WxLHBwu.png",
           "category": "Kids",
           "languages": [
+            "fra",
+            "zho",
+            "heb",
+            "ron",
+            "pol",
             "ara",
             "spa",
-            "deu",
             "kor",
-            "pol",
-            "rus",
-            "hun",
-            "zho",
-            "por",
-            "eng",
             "tur",
-            "ron",
+            "hun",
             "jpn",
-            "fra",
-            "heb"
+            "deu",
+            "rus",
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -27415,14 +27339,14 @@
           "logo": "https://i.imgur.com/4BDJ5FT.png",
           "category": "Kids",
           "languages": [
-            "spa",
-            "pol",
-            "ita",
-            "por",
-            "eng",
-            "tur",
             "fra",
-            "heb"
+            "heb",
+            "pol",
+            "spa",
+            "tur",
+            "ita",
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -27698,9 +27622,9 @@
           "category": "Kids",
           "languages": [
             "mal",
-            "ind",
-            "vie",
             "zho",
+            "vie",
+            "ind",
             "eng"
           ],
           "is_punjabi": false,
@@ -27785,8 +27709,8 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
           "category": "Animation",
           "languages": [
-            "eng",
-            "jpn"
+            "jpn",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -27825,9 +27749,9 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
           "category": "Animation",
           "languages": [
-            "por",
             "spa",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -27854,10 +27778,10 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
           "category": "Animation",
           "languages": [
-            "ind",
-            "tha",
             "vie",
-            "eng"
+            "tha",
+            "eng",
+            "ind"
           ],
           "is_punjabi": false,
           "streams": [
@@ -27884,16 +27808,16 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
           "category": "Animation",
           "languages": [
+            "fra",
+            "ces",
+            "ron",
+            "bul",
+            "pol",
+            "dan",
+            "hun",
             "deu",
             "rus",
-            "pol",
-            "hun",
-            "ces",
-            "eng",
-            "dan",
-            "bul",
-            "ron",
-            "fra"
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -27948,8 +27872,8 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
           "category": "Animation",
           "languages": [
-            "vie",
-            "eng"
+            "eng",
+            "vie"
           ],
           "is_punjabi": false,
           "streams": [
@@ -27968,16 +27892,16 @@
           "logo": "https://i.imgur.com/9MrzLb1.png",
           "category": "Kids",
           "languages": [
+            "ces",
+            "ron",
+            "bul",
+            "pol",
+            "dan",
+            "hun",
+            "ell",
             "deu",
             "rus",
-            "pol",
-            "hun",
-            "ces",
-            "eng",
-            "dan",
-            "bul",
-            "ron",
-            "ell"
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -28125,8 +28049,8 @@
           "logo": "https://i.imgur.com/2FlIQUO.png",
           "category": "Animation",
           "languages": [
-            "jap",
-            "eng"
+            "eng",
+            "jap"
           ],
           "is_punjabi": false,
           "streams": [
@@ -28245,8 +28169,8 @@
           "logo": "https://images.pluto.tv/channels/629a066860ef810008267b70/colorLogoPNG.png?w=512",
           "category": "Animation",
           "languages": [
-            "fra",
-            "spa"
+            "spa",
+            "fra"
           ],
           "is_punjabi": false,
           "streams": [
@@ -28294,8 +28218,8 @@
           "category": "Entertainment",
           "languages": [
             "spa",
-            "por",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -28393,8 +28317,8 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
           "category": "Kids",
           "languages": [
-            "eng",
-            "jpn"
+            "jpn",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -28605,10 +28529,10 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GUBBARE/images/LOGO_HD/image.png",
           "category": "Kids",
           "languages": [
-            "tel",
             "tam",
             "hin",
-            "eng"
+            "eng",
+            "tel"
           ],
           "is_punjabi": false,
           "streams": [
@@ -28654,9 +28578,9 @@
           "logo": "https://provider-static.plex.tv/epg/cms/production/cff7361f-e0ba-4aeb-9251-9530f4eb1d80/FilmRise_Anime_1500x1000_Light_Logo.png",
           "category": "Animation",
           "languages": [
-            "jap",
             "deu",
-            "eng"
+            "eng",
+            "jap"
           ],
           "is_punjabi": false,
           "streams": [
@@ -28778,10 +28702,10 @@
           "logo": "https://i.imgur.com/FxDBbpz.jpeg",
           "category": "Kids",
           "languages": [
-            "urd",
+            "eng",
             "ara",
-            "zho",
-            "eng"
+            "urd",
+            "zho"
           ],
           "is_punjabi": false,
           "streams": [
@@ -28949,10 +28873,10 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HISTORY_TV18/images/LOGO_HD/image.png",
           "category": "Documentary",
           "languages": [
-            "tel",
             "tam",
             "hin",
-            "eng"
+            "eng",
+            "tel"
           ],
           "is_punjabi": false,
           "streams": [
@@ -29081,10 +29005,10 @@
           "category": "Kids",
           "languages": [
             "ces",
-            "por",
-            "eng",
             "heb",
-            "slk"
+            "slk",
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -29469,8 +29393,8 @@
           "logo": "https://i.imgur.com/qIoipDq.png",
           "category": "Kids",
           "languages": [
-            "eng",
-            "tur"
+            "tur",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -29494,8 +29418,8 @@
           "category": "Animation",
           "languages": [
             "hun",
-            "ron",
-            "eng"
+            "eng",
+            "ron"
           ],
           "is_punjabi": false,
           "streams": [
@@ -29560,9 +29484,9 @@
           "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png",
           "category": "Animation",
           "languages": [
-            "fra",
             "ita",
             "spa",
+            "fra",
             "eng"
           ],
           "is_punjabi": false,
@@ -29591,8 +29515,8 @@
           "category": "Animation",
           "languages": [
             "deu",
-            "por",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -29683,8 +29607,8 @@
           "languages": [
             "spa",
             "fra",
-            "por",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -29703,25 +29627,6 @@
           ],
           "aliases": [
             "NatureTime"
-          ]
-        },
-        {
-          "id": "NickJrClub.au",
-          "name": "Nick Jr Club",
-          "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
-          "category": "Kids",
-          "languages": [
-            "eng"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://i.mjh.nz/.r/10-nick-jr.m3u8",
-              "status": "working"
-            }
-          ],
-          "aliases": [
-            "Nick Jr Club"
           ]
         },
         {
@@ -29839,8 +29744,8 @@
           "logo": "https://i.imgur.com/KT4tdQs.png",
           "category": "Kids",
           "languages": [
-            "eng",
             "spa",
+            "eng",
             "por"
           ],
           "is_punjabi": false,
@@ -29882,44 +29787,6 @@
           ]
         },
         {
-          "id": "NickToons.au",
-          "name": "NickToons",
-          "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png",
-          "category": "Kids",
-          "languages": [
-            "eng"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://i.mjh.nz/.r/10-nicktoons.m3u8",
-              "status": "working"
-            }
-          ],
-          "aliases": [
-            "NickToons"
-          ]
-        },
-        {
-          "id": "NickToons90s.au",
-          "name": "NickToons 90s",
-          "logo": "https://images.pluto.tv/channels/64805525536e0c0008a19ca8/colorLogoPNG.png",
-          "category": "Kids",
-          "languages": [
-            "eng"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8",
-              "status": "working"
-            }
-          ],
-          "aliases": [
-            "NickToons 90s"
-          ]
-        },
-        {
           "id": "Nickelodeon.de",
           "name": "Nickelodeon",
           "logo": "https://i.imgur.com/E84jnP8.png",
@@ -29945,8 +29812,8 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png",
           "category": "Kids",
           "languages": [
-            "ron",
-            "eng"
+            "eng",
+            "ron"
           ],
           "is_punjabi": false,
           "streams": [
@@ -30314,8 +30181,8 @@
           "languages": [
             "spa",
             "fra",
-            "jap",
-            "eng"
+            "eng",
+            "jap"
           ],
           "is_punjabi": false,
           "streams": [
@@ -30518,10 +30385,10 @@
           "logo": "https://images.pluto.tv/channels/62a2e8d8a1c8650007e95bac/colorLogoPNG.png",
           "category": "Animation",
           "languages": [
-            "spa",
             "jap",
-            "por",
-            "eng"
+            "spa",
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -30567,8 +30434,8 @@
           "logo": "https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG.png",
           "category": "Animation",
           "languages": [
-            "jap",
-            "eng"
+            "eng",
+            "jap"
           ],
           "is_punjabi": false,
           "streams": [
@@ -30630,9 +30497,9 @@
           "logo": "https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png",
           "category": "Kids",
           "languages": [
-            "dan",
             "nor",
             "swe",
+            "dan",
             "eng"
           ],
           "is_punjabi": false,
@@ -30828,8 +30695,8 @@
           "logo": "https://images.pluto.tv/channels/61c09938e0d3a700072b68b1/colorLogoPNG_1749627293329.png",
           "category": "Kids",
           "languages": [
-            "dan",
             "nor",
+            "dan",
             "eng"
           ],
           "is_punjabi": false,
@@ -30853,9 +30720,9 @@
           "logo": "https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png",
           "category": "Kids",
           "languages": [
-            "dan",
             "nor",
             "swe",
+            "dan",
             "eng"
           ],
           "is_punjabi": false,
@@ -31125,9 +30992,9 @@
           "logo": "https://images.pluto.tv/channels/660bff28516d260008479e23/colorLogoPNG.png",
           "category": "Animation",
           "languages": [
-            "dan",
             "nor",
             "swe",
+            "dan",
             "eng"
           ],
           "is_punjabi": false,
@@ -31174,9 +31041,9 @@
           "logo": "https://images.pluto.tv/channels/664f132c8ea5560008ce4d86/colorLogoPNG.png",
           "category": "Animation",
           "languages": [
-            "dan",
             "nor",
             "swe",
+            "dan",
             "eng"
           ],
           "is_punjabi": false,
@@ -31204,9 +31071,9 @@
           "logo": "https://images.pluto.tv/channels/65d87a66ec9fda0008a5ac11/colorLogoPNG.png",
           "category": "Animation",
           "languages": [
-            "dan",
             "nor",
             "swe",
+            "dan",
             "eng"
           ],
           "is_punjabi": false,
@@ -31405,9 +31272,9 @@
           "logo": "https://images.pluto.tv/channels/664f0eaa8ce31100088036bd/colorLogoPNG.png",
           "category": "Animation",
           "languages": [
-            "dan",
             "nor",
             "swe",
+            "dan",
             "eng"
           ],
           "is_punjabi": false,
@@ -31665,8 +31532,8 @@
           "logo": "https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png",
           "category": "Kids",
           "languages": [
-            "dan",
             "nor",
+            "dan",
             "eng"
           ],
           "is_punjabi": false,
@@ -31709,8 +31576,8 @@
           "logo": "https://i.imgur.com/fvGlwKo.png",
           "category": "Kids",
           "languages": [
-            "eng",
-            "nld"
+            "nld",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -32009,8 +31876,8 @@
           "category": "Animation",
           "languages": [
             "spa",
-            "por",
-            "eng"
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -32136,9 +32003,9 @@
           "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png",
           "category": "Animation",
           "languages": [
-            "tel",
+            "tam",
             "hin",
-            "tam"
+            "tel"
           ],
           "is_punjabi": false,
           "streams": [
@@ -32203,6 +32070,25 @@
           ],
           "aliases": [
             "Yu-Gi-Oh!"
+          ]
+        },
+        {
+          "id": "ZBCartoon.in",
+          "name": "ZB Cartoon",
+          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png",
+          "category": "Kids",
+          "languages": [
+            "ben"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
+              "status": "working"
+            }
+          ],
+          "aliases": [
+            "ZB Cartoon"
           ]
         },
         {
@@ -32368,11 +32254,11 @@
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
           "category": "Animation",
           "languages": [
-            "swe",
-            "por",
-            "eng",
             "nor",
-            "nld"
+            "swe",
+            "nld",
+            "eng",
+            "por"
           ],
           "is_punjabi": false,
           "streams": [
@@ -32470,8 +32356,8 @@
           "logo": "https://i.imgur.com/mZnH8ep.png",
           "category": "Animation",
           "languages": [
-            "vie",
-            "eng"
+            "eng",
+            "vie"
           ],
           "is_punjabi": false,
           "streams": [
@@ -32501,26 +32387,6 @@
           ],
           "aliases": [
             "FMH Kids"
-          ]
-        },
-        {
-          "id": "JimJam.ro",
-          "name": "JimJam",
-          "logo": "https://i.imgur.com/ODhkYyx.png",
-          "category": "Kids",
-          "languages": [
-            "ron",
-            "eng"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fsaruman1.tharen001.cfd%2Fjimy%2Fusergenq3n0lz7kr-got.htm",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "JimJam"
           ]
         },
         {
@@ -32568,10 +32434,10 @@
           "category": "Kids",
           "languages": [
             "lav",
-            "rus",
-            "eng",
             "est",
-            "lit"
+            "lit",
+            "rus",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -32681,6 +32547,25 @@
           ]
         },
         {
+          "id": "NickJrClub.au",
+          "name": "Nick Jr Club",
+          "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
+          "category": "Kids",
+          "languages": [
+            "eng"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://i.mjh.nz/.r/10-nick-jr.m3u8",
+              "status": "unverified"
+            }
+          ],
+          "aliases": [
+            "Nick Jr Club"
+          ]
+        },
+        {
           "id": "NickJr.de",
           "name": "Nick Jr.",
           "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
@@ -32697,6 +32582,44 @@
           ],
           "aliases": [
             "Nick Jr."
+          ]
+        },
+        {
+          "id": "NickToons.au",
+          "name": "NickToons",
+          "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png",
+          "category": "Kids",
+          "languages": [
+            "eng"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://i.mjh.nz/.r/10-nicktoons.m3u8",
+              "status": "unverified"
+            }
+          ],
+          "aliases": [
+            "NickToons"
+          ]
+        },
+        {
+          "id": "NickToons90s.au",
+          "name": "NickToons 90s",
+          "logo": "https://images.pluto.tv/channels/64805525536e0c0008a19ca8/colorLogoPNG.png",
+          "category": "Kids",
+          "languages": [
+            "eng"
+          ],
+          "is_punjabi": false,
+          "streams": [
+            {
+              "url": "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8",
+              "status": "unverified"
+            }
+          ],
+          "aliases": [
+            "NickToons 90s"
           ]
         },
         {
@@ -32725,13 +32648,13 @@
           "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NICK/images/LOGO_HD/image.png",
           "category": "Kids",
           "languages": [
-            "kan",
-            "ben",
-            "hin",
             "mal",
             "tam",
+            "kan",
+            "ben",
+            "tel",
             "mar",
-            "tel"
+            "hin"
           ],
           "is_punjabi": false,
           "streams": [
@@ -32750,8 +32673,8 @@
           "logo": "https://i.imgur.com/E84jnP8.png",
           "category": "Kids",
           "languages": [
-            "eng",
-            "nld"
+            "nld",
+            "eng"
           ],
           "is_punjabi": false,
           "streams": [
@@ -32793,8 +32716,8 @@
           "logo": "https://i.imgur.com/E84jnP8.png",
           "category": "Kids",
           "languages": [
-            "ind",
-            "eng"
+            "eng",
+            "ind"
           ],
           "is_punjabi": false,
           "streams": [
@@ -32832,8 +32755,8 @@
           "logo": "https://image.tmdb.org/t/p/original/fIYWvHIeqc1A9D4PyayFkgjRxCh.png",
           "category": "Animation",
           "languages": [
-            "hin",
             "spa",
+            "hin",
             "eng"
           ],
           "is_punjabi": false,
@@ -32884,25 +32807,6 @@
           ],
           "aliases": [
             "Total Crime"
-          ]
-        },
-        {
-          "id": "ZBCartoon.in",
-          "name": "ZB Cartoon",
-          "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png",
-          "category": "Kids",
-          "languages": [
-            "ben"
-          ],
-          "is_punjabi": false,
-          "streams": [
-            {
-              "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
-              "status": "unverified"
-            }
-          ],
-          "aliases": [
-            "ZB Cartoon"
           ]
         }
       ]
@@ -33626,16 +33530,16 @@
           "is_punjabi": false,
           "streams": [
             {
-              "url": "https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8",
-              "status": "working"
-            },
-            {
               "url": "https://d1msejlow1t3l4.cloudfront.net/fta/santwani/playlist.m3u8",
               "status": "working"
             },
             {
               "url": "https://fta.ektv.in/live/342/master.m3u8",
               "status": "working"
+            },
+            {
+              "url": "https://d1hyhsds9hb4o2.cloudfront.net/master.m3u8",
+              "status": "unverified"
             }
           ],
           "aliases": [
@@ -34411,8 +34315,8 @@
           "logo": "https://ktvbangla.com/wp-content/uploads/2025/10/cropped-Tribe-TV-REDLogo_High-RES.jpg",
           "category": "General",
           "languages": [
-            "ben",
-            "sat"
+            "sat",
+            "ben"
           ],
           "is_punjabi": false,
           "streams": [
